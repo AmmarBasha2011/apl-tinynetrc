@@ -1,20 +1,20 @@
 {
-  "name": "tinynetrc",
-  "package": "tinynetrc",
-  "version": "1.0.0",
-  "title": "مكتبة tinynetrc — مكتبة tinynetrc للغة APL للغة APL",
-  "description": "مكتبة tinynetrc للغة APL. كلمات عربية للغة APL تلف حزمة tinynetrc.",
-  "entry": "tinynetrc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tinynetrc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tinynetrc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tinynetrc"
+ "name": "tinynetrc",
+ "package": "tinynetrc",
+ "version": "1.0.0",
+ "title": "مكتبة tinynetrc للغة APL",
+ "description": "مكتبة tinynetrc للغة APL. كلمات عربية للغة APL تلف حزمة tinynetrc.",
+ "entry": "tinynetrc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tinynetrc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tinynetrc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tinynetrc"
 }
